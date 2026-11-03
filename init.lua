@@ -13,6 +13,7 @@ vim.keymap.set("v", "<space>x", ":lua<CR>", {})
 vim.keymap.set("n", "<Tab>", "<cmd>bnext<CR>", {})
 vim.keymap.set("n", "<S-Tab>", "<cmd>bprevious<CR>", {})
 vim.keymap.set("n", "<space>s", "<cmd>write<CR>", { silent = true })
+vim.keymap.set("n", "<space>q", "<cmd>quit<CR>", { silent = true })
 
 -- Highlight when yanking (copying) text
 --  Try it with `yap` in normal mode
