@@ -11,15 +11,6 @@ dap.adapters.php = {
     },
 }
 
-dap.configurations.php = {
-    {
-        type = "php",
-        request = "launch",
-        name = "Listen for Xdebug",
-        port = 9003,
-    },
-}
-
 dap.listeners.after.event_initialized["dapui_config"] = function()
     dapui.open()
 end
@@ -37,3 +28,7 @@ vim.keymap.set("n", "<F9>", dap.toggle_breakpoint, { desc = "Debug: Toggle break
 vim.keymap.set("n", "<F10>", dap.step_over, { desc = "Debug: Step over" })
 vim.keymap.set("n", "<F11>", dap.step_into, { desc = "Debug: Step into" })
 vim.keymap.set("n", "<S-F11>", dap.step_out, { desc = "Debug: Step out" })
+vim.keymap.set("n", "<S-F5>", function ()
+	dap.terminate()
+	dapui.close()
+end, { desc = "Debug: Terminate" })
