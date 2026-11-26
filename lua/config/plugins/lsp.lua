@@ -15,10 +15,6 @@ return {
 	    },
 	},
 	config = function()
-	    vim.diagnostic.config({
-		virtual_lines = true,
-	    })
-
 	    vim.keymap.set("n", "<leader>tf", function() vim.diagnostic.open_float() end)
 
 	    local vue_plugin = {
