@@ -54,7 +54,8 @@ return {
 		"vtsls",
 		"vue_ls",
 		"tailwindcss",
-		"rust-analyzer",
+		"jdtls",
+		"gopls",
 	    })
 	end,
     }
